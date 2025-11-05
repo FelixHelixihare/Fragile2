@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://bt5dx6ofkhcp4"]
+
+[ext_resource type="Script" path="res://Scripts/Bonus.gd" id="1_g7buq"]
+
+[node name="Bonus" type="CharacterBody2D" groups=["Enemies"]]
+y_sort_enabled = true
+script = ExtResource("1_g7buq")
+endPos = -254
+textColor = Color(0, 0, 1, 1)
+
+[node name="WordHolder" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -49.5
+offset_top = -99.0
+offset_right = 57.5
+offset_bottom = -73.0
+grow_horizontal = 2
+text = "ORION'S BELT"
+horizontal_alignment = 1
+
+[node name="BashRecover" type="Timer" parent="."]
+wait_time = 3.0

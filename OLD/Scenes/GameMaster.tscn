@@ -1,0 +1,386 @@
+[gd_scene load_steps=18 format=2]
+
+[ext_resource path="res://OLD/Scripts/GameMaster.gd" type="Script" id=1]
+[ext_resource path="res://OLD/Scripts/Enemies.gd" type="Script" id=2]
+[ext_resource path="res://icon.png" type="Texture2D" id=3]
+[ext_resource path="res://OLD/Scripts/Bash.gd" type="Script" id=4]
+[ext_resource path="res://OLD/Scripts/Blast.gd" type="Script" id=5]
+[ext_resource path="res://OLD/Scripts/Decimate.gd" type="Script" id=6]
+[ext_resource path="res://OLD/Scripts/Upgrade.gd" type="Script" id=7]
+[ext_resource path="res://OLD/Scripts/MenuButton.gd" type="Script" id=8]
+[ext_resource path="res://Monstra-Fragilis/MainBackground2.png" type="Texture2D" id=9]
+[ext_resource path="res://Monstra-Fragilis/Bash.png" type="Texture2D" id=10]
+[ext_resource path="res://Monstra-Fragilis/Blast.png" type="Texture2D" id=11]
+[ext_resource path="res://Monstra-Fragilis/Retry.png" type="Texture2D" id=12]
+[ext_resource path="res://Monstra-Fragilis/Decimate.png" type="Texture2D" id=13]
+[ext_resource path="res://Monstra-Fragilis/ToTitle.png" type="Texture2D" id=14]
+
+[sub_resource type="Shader" id=1]
+code = "shader_type canvas_item;
+
+uniform vec2 pos;
+uniform vec2 viewport_size;
+uniform float r;
+
+void fragment() {
+	vec2 delta = (UV * viewport_size - pos);
+	float dist2 = delta.x * delta.x + delta.y * delta.y;
+	COLOR = vec4(0.0,0.0,0.0,dist2 < r*r ? 0.0 : 1.0);
+}"
+
+[sub_resource type="ShaderMaterial" id=2]
+shader = SubResource( 1 )
+shader_param/pos = Vector2( 512, 300 )
+shader_param/viewport_size = Vector2( 1024, 600 )
+shader_param/r = 0.0
+
+[sub_resource type="ImageTexture" id=3]
+size = Vector2( 1024, 600 )
+
+[node name="GameMaster" type="Node2D"]
+process_mode = 3
+script = ExtResource( 1 )
+
+[node name="Player" type="Sprite2D" parent="."]
+position = Vector2( 128, 384 )
+texture = ExtResource( 3 )
+
+[node name="Enemies" type="Node2D" parent="."]
+process_mode = 1
+script = ExtResource( 2 )
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="EthericType" type="LineEdit" parent="CanvasLayer"]
+offset_left = 384.0
+offset_top = 552.0
+offset_right = 640.0
+offset_bottom = 576.0
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 86.0
+offset_bottom = 38.0
+text = "Wave: %s"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer"]
+offset_left = 192.0
+offset_top = 16.0
+offset_right = 402.0
+offset_bottom = 98.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="BASH" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" groups=["validTargets"]]
+offset_right = 80.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+alignment = 1
+script = ExtResource( 4 )
+amount = 1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/HBoxContainer/BASH"]
+offset_right = 80.0
+offset_bottom = 64.0
+texture = ExtResource( 10 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer/BASH"]
+offset_top = 68.0
+offset_right = 80.0
+offset_bottom = 82.0
+text = "Bash ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Timer" type="Timer" parent="CanvasLayer/HBoxContainer/BASH"]
+wait_time = 5.0
+
+[node name="BLAST" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" groups=["validTargets"]]
+offset_left = 84.0
+offset_right = 164.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+alignment = 1
+script = ExtResource( 5 )
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/HBoxContainer/BLAST"]
+offset_right = 80.0
+offset_bottom = 64.0
+texture = ExtResource( 11 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer/BLAST"]
+offset_top = 68.0
+offset_right = 80.0
+offset_bottom = 82.0
+text = "Blast ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="DECIMATE" type="VBoxContainer" parent="CanvasLayer/HBoxContainer" groups=["validTargets"]]
+offset_left = 168.0
+offset_right = 248.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+alignment = 1
+script = ExtResource( 6 )
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/HBoxContainer/DECIMATE"]
+offset_right = 80.0
+offset_bottom = 64.0
+texture = ExtResource( 13 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/HBoxContainer/DECIMATE"]
+offset_top = 68.0
+offset_right = 80.0
+offset_bottom = 82.0
+text = "Decimate ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="UPGRADES" type="PanelContainer" parent="CanvasLayer"]
+visible = false
+offset_left = 192.0
+offset_top = 128.0
+offset_right = 514.0
+offset_bottom = 259.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/UPGRADES"]
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 315.0
+offset_bottom = 124.0
+alignment = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/UPGRADES/VBoxContainer"]
+offset_right = 308.0
+offset_bottom = 31.0
+text = "WAVE CLEARED!
+UPGRADES"
+align = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/UPGRADES/VBoxContainer"]
+offset_top = 35.0
+offset_right = 308.0
+offset_bottom = 117.0
+alignment = 1
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer" groups=["UPGRADES"]]
+offset_right = 74.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+script = ExtResource( 7 )
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer4"]
+offset_right = 74.0
+offset_bottom = 64.0
+texture = ExtResource( 3 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer4"]
+offset_top = 68.0
+offset_right = 74.0
+offset_bottom = 82.0
+text = "Decimate ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer" groups=["UPGRADES"]]
+offset_left = 78.0
+offset_right = 152.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+script = ExtResource( 7 )
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer5"]
+offset_right = 74.0
+offset_bottom = 64.0
+texture = ExtResource( 3 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer5"]
+offset_top = 68.0
+offset_right = 74.0
+offset_bottom = 82.0
+text = "Decimate ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer" groups=["UPGRADES"]]
+offset_left = 156.0
+offset_right = 236.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+script = ExtResource( 7 )
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer6"]
+offset_right = 74.0
+offset_bottom = 64.0
+texture = ExtResource( 3 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer6"]
+offset_top = 68.0
+offset_right = 74.0
+offset_bottom = 82.0
+text = "Decimate ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer" groups=["UPGRADES"]]
+offset_left = 234.0
+offset_right = 308.0
+offset_bottom = 82.0
+custom_minimum_size = Vector2( 80, 0 )
+script = ExtResource( 7 )
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer7"]
+offset_right = 74.0
+offset_bottom = 64.0
+texture = ExtResource( 3 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer7"]
+offset_top = 68.0
+offset_right = 74.0
+offset_bottom = 82.0
+text = "Decimate ()"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="MainMenu" type="PanelContainer" parent="CanvasLayer"]
+visible = false
+offset_left = 264.0
+offset_top = 224.0
+offset_right = 576.0
+offset_bottom = 384.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MainMenu"]
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 305.0
+offset_bottom = 153.0
+alignment = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/MainMenu/VBoxContainer"]
+offset_top = 14.0
+offset_right = 298.0
+offset_bottom = 28.0
+text = "YOU DIED, GAME OVER!"
+align = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MainMenu/VBoxContainer"]
+offset_top = 32.0
+offset_right = 298.0
+offset_bottom = 131.0
+alignment = 1
+
+[node name="RETRY" type="VBoxContainer" parent="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer" groups=["mainMenu"]]
+offset_left = 83.0
+offset_right = 147.0
+offset_bottom = 99.0
+alignment = 1
+script = ExtResource( 8 )
+type = "retry"
+information = NodePath("Label")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer/RETRY"]
+offset_right = 64.0
+offset_bottom = 64.0
+texture = ExtResource( 12 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer/RETRY"]
+offset_top = 68.0
+offset_right = 64.0
+offset_bottom = 99.0
+text = "Retry?
+#####"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="EXIT" type="VBoxContainer" parent="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer" groups=["mainMenu"]]
+offset_left = 151.0
+offset_right = 215.0
+offset_bottom = 99.0
+alignment = 1
+script = ExtResource( 8 )
+type = "title"
+information = NodePath("Label")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer/EXIT"]
+offset_right = 64.0
+offset_bottom = 64.0
+texture = ExtResource( 14 )
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer/EXIT"]
+offset_top = 68.0
+offset_right = 64.0
+offset_bottom = 99.0
+text = "To Title
+#####"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Sprite2D" type="TextureRect" parent="CanvasLayer"]
+material = SubResource( 2 )
+offset_right = 1024.0
+offset_bottom = 600.0
+texture = SubResource( 3 )
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer2"]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource( 9 )
+
+[connection signal="waveCleared" from="Enemies" to="." method="_on_Enemies_waveCleared"]
+[connection signal="tween_completed" from="Tween" to="." method="_on_Tween_tween_completed"]
+[connection signal="text_submitted" from="CanvasLayer/EthericType" to="." method="_on_EthericType_text_entered"]
+[connection signal="timeout" from="CanvasLayer/HBoxContainer/BASH/Timer" to="CanvasLayer/HBoxContainer/BASH" method="_on_Timer_timeout"]
+[connection signal="upgradeSelected" from="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer4" to="." method="on_upgradeSelected"]
+[connection signal="upgradeSelected" from="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer5" to="." method="on_upgradeSelected"]
+[connection signal="upgradeSelected" from="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer6" to="." method="on_upgradeSelected"]
+[connection signal="upgradeSelected" from="CanvasLayer/UPGRADES/VBoxContainer/HBoxContainer/VBoxContainer7" to="." method="on_upgradeSelected"]
+[connection signal="buttonSelected" from="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer/RETRY" to="." method="_on_menuButton_buttonSelected"]
+[connection signal="buttonSelected" from="CanvasLayer/MainMenu/VBoxContainer/HBoxContainer/EXIT" to="." method="_on_menuButton_buttonSelected"]

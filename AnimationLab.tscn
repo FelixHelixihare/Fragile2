@@ -1,0 +1,483 @@
+[gd_scene load_steps=13 format=2]
+
+[ext_resource path="res://Graphics/Grunt/GruntHeadJaw.png" type="Texture2D" id=1]
+[ext_resource path="res://Graphics/Grunt/GruntHeadTop.png" type="Texture2D" id=2]
+[ext_resource path="res://Graphics/Grunt/GruntBackArm.png" type="Texture2D" id=3]
+[ext_resource path="res://Graphics/Grunt/GruntFrontArm.png" type="Texture2D" id=4]
+[ext_resource path="res://Graphics/Grunt/GruntTorso.png" type="Texture2D" id=5]
+[ext_resource path="res://Graphics/Grunt/GruntBackLeg.png" type="Texture2D" id=6]
+[ext_resource path="res://Graphics/Grunt/GruntFrontLeg.png" type="Texture2D" id=7]
+
+[sub_resource type="Animation" id=2]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/path = NodePath("GruntHead/GruntHeadJaw:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/1/type = "bezier"
+tracks/1/path = NodePath("GruntHead/GruntHeadTop:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/2/type = "bezier"
+tracks/2/path = NodePath("GruntFrontArm:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"points": PackedFloat32Array( -37.9, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/3/type = "bezier"
+tracks/3/path = NodePath("GruntBackArm:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"points": PackedFloat32Array( -37.9, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/4/type = "bezier"
+tracks/4/path = NodePath("GruntFrontArm:position:x")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"points": PackedFloat32Array( 264, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/5/type = "bezier"
+tracks/5/path = NodePath("GruntFrontArm:position:y")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"points": PackedFloat32Array( 183, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/6/type = "bezier"
+tracks/6/path = NodePath("GruntFrontLeg:offset:x")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"points": PackedFloat32Array( 0.597, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/7/type = "bezier"
+tracks/7/path = NodePath("GruntFrontLeg:offset:y")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"points": PackedFloat32Array( 15.628, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/8/type = "bezier"
+tracks/8/path = NodePath("GruntFrontLeg:rotation_degrees")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/9/type = "bezier"
+tracks/9/path = NodePath("GruntFrontLeg:position:x")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"points": PackedFloat32Array( 13, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/10/type = "bezier"
+tracks/10/path = NodePath("GruntFrontLeg:position:y")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"points": PackedFloat32Array( 37, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/11/type = "bezier"
+tracks/11/path = NodePath("GruntTorso:position:x")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"points": PackedFloat32Array( 0.147919, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/12/type = "bezier"
+tracks/12/path = NodePath("GruntTorso:position:y")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"points": PackedFloat32Array( 10.3333, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/13/type = "bezier"
+tracks/13/path = NodePath("GruntBackArm:position:x")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"points": PackedFloat32Array( -16.8521, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/14/type = "bezier"
+tracks/14/path = NodePath("GruntBackArm:position:y")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"points": PackedFloat32Array( 0.333313, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/15/type = "bezier"
+tracks/15/path = NodePath("GruntHead:position:x")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/16/type = "bezier"
+tracks/16/path = NodePath("GruntHead:position:y")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/17/type = "bezier"
+tracks/17/path = NodePath("GruntTorso:rotation_degrees")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/18/type = "bezier"
+tracks/18/path = NodePath("GruntBackLeg:position:x")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"points": PackedFloat32Array( -1, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/19/type = "bezier"
+tracks/19/path = NodePath("GruntBackLeg:position:y")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/keys = {
+"points": PackedFloat32Array( 41, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+tracks/20/type = "bezier"
+tracks/20/path = NodePath("GruntBackLeg:rotation_degrees")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "bashed"
+
+[sub_resource type="Animation" id=4]
+resource_name = "death"
+
+[sub_resource type="Animation" id=5]
+resource_name = "hit"
+
+[sub_resource type="Animation" id=1]
+resource_name = "walk"
+loop = true
+tracks/0/type = "bezier"
+tracks/0/path = NodePath("GruntHead/GruntHeadJaw:rotation_degrees")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0, -16.8, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/1/type = "bezier"
+tracks/1/path = NodePath("GruntHead/GruntHeadTop:rotation_degrees")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0, 20, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/2/type = "bezier"
+tracks/2/path = NodePath("GruntBackArm:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"points": PackedFloat32Array( 32, -0.25, 0, 0.25, 0, -37.9, -0.25, 0, 0.25, 0, 32, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/3/type = "bezier"
+tracks/3/path = NodePath("GruntFrontArm:rotation_degrees")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"points": PackedFloat32Array( -37.9, -0.25, 0, 0.25, 0, 27.5, -0.25, 0, 0.25, 0, -37.9, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/4/type = "bezier"
+tracks/4/path = NodePath("GruntFrontArm:position:x")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"points": PackedFloat32Array( 15, -0.25, 0, 0.25, 0, 15.3078, -0.25, 0, 0.25, 0, 15.1479, -0.25, 0, 0.25, 0, 15.3078, -0.25, 0, 0.25, 0, 15, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/5/type = "bezier"
+tracks/5/path = NodePath("GruntFrontArm:position:y")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"points": PackedFloat32Array( -4, -0.25, 0, 0.25, 0, -6.65746, -0.25, 0, 0.25, 0, -0.995483, -0.25, 0, 0.25, 0, -6.65746, -0.25, 0, 0.25, 0, -4, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/6/type = "bezier"
+tracks/6/path = NodePath("GruntFrontLeg:rotation_degrees")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"points": PackedFloat32Array( -27.2, -0.25, 0, 0.25, 0, 26.923, -0.25, 0, 0.25, 0, -27.2, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/7/type = "bezier"
+tracks/7/path = NodePath("GruntFrontLeg:position:x")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"points": PackedFloat32Array( 17, -0.25, 0, 0.25, 0, 14.7912, -0.25, 0, 0.25, 0, 9, -0.25, 0, 0.25, 0, 11, -0.25, 0, 0.25, 0, 17, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/8/type = "bezier"
+tracks/8/path = NodePath("GruntFrontLeg:position:y")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"points": PackedFloat32Array( 42, -0.25, 0, 0.25, 0, 36.8702, -0.25, 0, 0.25, 0, 37, -0.25, 0, 0.25, 0, 36, -0.25, 0, 0.25, 0, 42, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/9/type = "bezier"
+tracks/9/path = NodePath("GruntTorso:position:x")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"points": PackedFloat32Array( 0.147919, -0.25, 0, 0.25, 0, 0.410049, -0.25, 0, 0.25, 0, 0.147919, -0.25, 0, 0.25, 0, 0.410049, -0.25, 0, 0.25, 0, 0.147919, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/10/type = "bezier"
+tracks/10/path = NodePath("GruntTorso:position:y")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"points": PackedFloat32Array( 10.3333, -0.25, 0, 0.25, 0, 6.74787, -0.25, 0, 0.25, 0, 10.3333, -0.25, 0, 0.25, 0, 6.74787, -0.25, 0, 0.25, 0, 10.3333, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/11/type = "bezier"
+tracks/11/path = NodePath("GruntBackArm:position:x")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"points": PackedFloat32Array( -16.8521, -0.25, 0, 0.25, 0, -16.59, -0.25, 0, 0.25, 0, -16.8521, -0.25, 0, 0.25, 0, -16.59, -0.25, 0, 0.25, 0, -16.8521, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/12/type = "bezier"
+tracks/12/path = NodePath("GruntBackArm:position:y")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"points": PackedFloat32Array( 0.333313, -0.25, 0, 0.25, 0, -3.25213, -0.25, 0, 0.25, 0, 0.333313, -0.25, 0, 0.25, 0, -3.25213, -0.25, 0, 0.25, 0, 0.333313, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/13/type = "bezier"
+tracks/13/path = NodePath("GruntHead:position:x")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0, 0.262131, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0, 0.262131, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/14/type = "bezier"
+tracks/14/path = NodePath("GruntHead:position:y")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/keys = {
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0, -3.58544, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0, -3.58544, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.2, 0.5, 0.7, 1 )
+}
+tracks/15/type = "bezier"
+tracks/15/path = NodePath("GruntTorso:rotation_degrees")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/keys = {
+"points": PackedFloat32Array( -8.8, -0.25, 0, 0.25, 0, 9.4, -0.25, 0, 0.25, 0, -8.8, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/16/type = "bezier"
+tracks/16/path = NodePath("GruntBackLeg:position:x")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/keys = {
+"points": PackedFloat32Array( -1, -0.25, 0, 0.25, 0, 5, -0.25, 0, 0.25, 0, -1, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/17/type = "bezier"
+tracks/17/path = NodePath("GruntBackLeg:position:y")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/keys = {
+"points": PackedFloat32Array( 41, -0.25, 0, 0.25, 0, 38, -0.25, 0, 0.25, 0, 41, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+tracks/18/type = "bezier"
+tracks/18/path = NodePath("GruntBackLeg:rotation_degrees")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/keys = {
+"points": PackedFloat32Array( 32.3258, -0.25, 0, 0.25, 0, -26.6542, -0.25, 0, 0.25, 0, 32.3258, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.5, 1 )
+}
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Grunt" type="Node2D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Grunt"]
+anims/RESET = SubResource( 2 )
+anims/bashed = SubResource( 3 )
+anims/death = SubResource( 4 )
+anims/hit = SubResource( 5 )
+anims/walk = SubResource( 1 )
+
+[node name="GruntBackArm" type="Sprite2D" parent="Grunt"]
+position = Vector2( -16.8521, 0.333313 )
+rotation = -0.66148
+texture = ExtResource( 3 )
+offset = Vector2( 0, 18.352 )
+
+[node name="GruntBackLeg" type="Sprite2D" parent="Grunt"]
+position = Vector2( -1, 41 )
+texture = ExtResource( 6 )
+offset = Vector2( 0.597, 15.628 )
+
+[node name="GruntTorso" type="Sprite2D" parent="Grunt"]
+position = Vector2( 0.147919, 10.3333 )
+texture = ExtResource( 5 )
+
+[node name="GruntFrontLeg" type="Sprite2D" parent="Grunt"]
+position = Vector2( 13, 37 )
+texture = ExtResource( 7 )
+offset = Vector2( 0.597, 15.628 )
+
+[node name="GruntFrontArm" type="Sprite2D" parent="Grunt"]
+position = Vector2( 264, 183 )
+rotation = -0.66148
+texture = ExtResource( 4 )
+offset = Vector2( 0, 18.352 )
+
+[node name="GruntHead" type="Node2D" parent="Grunt"]
+
+[node name="GruntHeadTop" type="Sprite2D" parent="Grunt/GruntHead"]
+position = Vector2( 7.14792, -20.6667 )
+texture = ExtResource( 2 )
+offset = Vector2( -15.373, -15.979 )
+region_rect = Rect2( -25, -15, 25, 15 )
+
+[node name="GruntHeadJaw" type="Sprite2D" parent="Grunt/GruntHead"]
+position = Vector2( 6.70523, -18.7163 )
+texture = ExtResource( 1 )
+offset = Vector2( -13.702, 8.941 )
+
+[node name="Wizard" type="Node2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -65.0
+offset_top = 75.0
+offset_right = 68.0
+offset_bottom = 115.0

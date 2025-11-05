@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0ydfjuy3tia4"]
+
+[ext_resource type="PackedScene" uid="uid://0tdtb7yt5dmb" path="res://Scenes/LightProp.tscn" id="1_3xwv8"]
+
+[node name="TestPropSet" type="Node2D"]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0.501961, 0.501961, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+offset_right = 256.0
+offset_bottom = 648.0
+color = Color(0.501961, 0, 0.25098, 1)
+
+[node name="LightProp" parent="." instance=ExtResource("1_3xwv8")]
+position = Vector2(576, 408)
+crawlerScale = 20.0
+
+[node name="Light3D" parent="LightProp" index="0"]
+scale = Vector2(5, 5)
+
+[node name="LightProp3" parent="." instance=ExtResource("1_3xwv8")]
+position = Vector2(256, 192)
+crawlerScale = 20.0
+
+[node name="Light3D" parent="LightProp3" index="0"]
+scale = Vector2(5, 5)
+
+[node name="LightProp2" parent="." instance=ExtResource("1_3xwv8")]
+position = Vector2(896, 192)
+isDynamic = true
+isShrinking = true
+
+[node name="Light3D" parent="LightProp2" index="0"]
+scale = Vector2(5, 5)
+
+[editable path="LightProp"]
+[editable path="LightProp3"]
+[editable path="LightProp2"]

@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://xheqh4i257bs"]
+
+[ext_resource type="Script" path="res://Scripts/Wizard.gd" id="1_jwryi"]
+
+[node name="Wizard" type="CharacterBody2D" groups=["Enemies"]]
+y_sort_enabled = true
+script = ExtResource("1_jwryi")
+value = 150
+model = "wizardRegular"
+
+[node name="WordHolder" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -46.0
+offset_top = -128.0
+offset_right = 61.0
+offset_bottom = -102.0
+grow_horizontal = 2
+text = "ORION'S BELT"
+horizontal_alignment = 1
+
+[node name="BashRecover" type="Timer" parent="."]
+wait_time = 3.0
+
+[node name="Duration" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="timeout" from="BashRecover" to="." method="_on_BashRecover_timeout"]
+[connection signal="timeout" from="Duration" to="." method="_on_Duration_timeout"]

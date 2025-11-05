@@ -1,0 +1,244 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1762305017
+AnimationLab.tscn::PackedScene::-1::1738992892::0::1::::<><>::res://Graphics/Grunt/GruntHeadJaw.png<>res://Graphics/Grunt/GruntHeadTop.png<>res://Graphics/Grunt/GruntBackArm.png<>res://Graphics/Grunt/GruntFrontArm.png<>res://Graphics/Grunt/GruntTorso.png<>res://Graphics/Grunt/GruntBackLeg.png<>res://Graphics/Grunt/GruntFrontLeg.png
+default_env.tres::Environment::7653976557768700792::1738993353::0::1::::<><>::
+export_presets.cfg::TextFile::-1::1650849845::0::1::::<><>::
+GruntTestFoot.png::CompressedTexture2D::9218524046556807991::1679659953::1738992913::1::::<><>::
+icon.png::CompressedTexture2D::994549000018064757::1649466738::1738993010::1::::<><>::
+TestLevel.json::JSON::-1::1649477385::0::1::::<><>::
+words_alpha.txt::TextFile::-1::1649467857::0::1::::<><>::
+::res://Graphics/::1738583019
+continue.png::CompressedTexture2D::4926916729046682717::1700193445::1738992894::1::::<><>::
+exit.png::CompressedTexture2D::6988676951177622135::1700193445::1738992894::1::::<><>::
+FragileIITitle.png::CompressedTexture2D::2056171208848771265::1700193445::1738992894::1::::<><>::
+gameOver.png::CompressedTexture2D::4810204284001804698::1700194649::1738992894::1::::<><>::
+GameOverMenu.png::CompressedTexture2D::4121426731863345639::1700990881::1738992894::1::::<><>::
+LevelComplete.png::CompressedTexture2D::2601403011281139991::1700193445::1738992894::1::::<><>::
+LevelCompleteMenu.png::CompressedTexture2D::9086031719469765466::1700990881::1738992894::1::::<><>::
+newBackground.png::CompressedTexture2D::8811791651473160639::1708841490::1738992894::1::::<><>::
+pause.png::CompressedTexture2D::5522976759536989889::1700193445::1738992894::1::::<><>::
+PausedMenu.png::CompressedTexture2D::8973244696575405621::1700990881::1738992894::1::::<><>::
+replay.png::CompressedTexture2D::3390802590805286522::1700193445::1738992894::1::::<><>::
+resume.png::CompressedTexture2D::7775666977091866222::1700193445::1738992894::1::::<><>::
+torch.png::CompressedTexture2D::2564241184396869200::1705623322::1738992894::1::::<><>::
+::res://Graphics/Grunt/::1738992914
+GruntBackArm (2).png::CompressedTexture2D::6793946337847802111::1679639095::1738992914::1::::<><>::
+GruntBackArm.png::CompressedTexture2D::6630232708783495243::1679639095::1738992914::1::::<><>::
+GruntBackLeg (2).png::CompressedTexture2D::4331243293245760605::1679642897::1738992914::1::::<><>::
+GruntBackLeg.png::CompressedTexture2D::3571103747830058795::1679642897::1738992914::1::::<><>::
+GruntFrontArm (2).png::CompressedTexture2D::3175914450543916710::1679639095::1738992914::1::::<><>::
+GruntFrontArm.png::CompressedTexture2D::5382794353728884479::1679639095::1738992914::1::::<><>::
+GruntFrontLeg (2).png::CompressedTexture2D::4033728724765361399::1695548473::1738992894::1::::<><>::
+GruntFrontLeg (3).png::CompressedTexture2D::5414902871889311782::1695548393::1738992914::1::::<><>::
+GruntFrontLeg.png::CompressedTexture2D::7861668421100471480::1679641718::1738992914::1::::<><>::
+GruntHeadJaw (2).png::CompressedTexture2D::2763613876520141533::1679629852::1738992914::1::::<><>::
+GruntHeadJaw.png::CompressedTexture2D::2047212011671278690::1679629852::1738992914::1::::<><>::
+GruntHeadTop (2).png::CompressedTexture2D::1516484478829389548::1679639249::1738992914::1::::<><>::
+GruntHeadTop.png::CompressedTexture2D::6514654383074532042::1679639249::1738992914::1::::<><>::
+GruntTorso (2).png::CompressedTexture2D::3292078325653421721::1679639095::1738992914::1::::<><>::
+GruntTorso.png::CompressedTexture2D::6805233686920785878::1679639095::1738992914::1::::<><>::
+::res://Graphics/Powers/::1738583019
+AethericType-Chassis.png::CompressedTexture2D::1881107151118844576::1706162948::1738992894::1::::<><>::
+AethericType-Input.png::CompressedTexture2D::2326681990539204162::1706162948::1738992894::1::::<><>::
+Power-Bash-Cooldown.png::CompressedTexture2D::3702137740782878238::1706162929::1738992894::1::::<><>::
+Power-Bash.png::CompressedTexture2D::2885615151399350554::1706162929::1738992894::1::::<><>::
+Power-Blast-Cooldown.png::CompressedTexture2D::9186350262764910229::1706162929::1738992894::1::::<><>::
+Power-Blast.png::CompressedTexture2D::8020679441297666098::1706162929::1738992894::1::::<><>::
+Power-Burst-Cooldown.png::CompressedTexture2D::5338355347976605909::1706162929::1738992894::1::::<><>::
+Power-Burst.png::CompressedTexture2D::6042983636423063200::1706162929::1738992894::1::::<><>::
+Power-Flash-Cooldown.png::CompressedTexture2D::4382510167794415449::1706162929::1738992894::1::::<><>::
+Power-Flash.png::CompressedTexture2D::8877213187647824497::1706162929::1738992894::1::::<><>::
+Power-Sludge-Cooldown.png::CompressedTexture2D::5842734393846187798::1706162929::1738992894::1::::<><>::
+Power-Sludge.png::CompressedTexture2D::6186454820210320407::1706162929::1738992894::1::::<><>::
+Power-Sweep-Cooldown.png::CompressedTexture2D::3820187540552844598::1706162929::1738992894::1::::<><>::
+Power-Sweep.png::CompressedTexture2D::2660933983837561454::1706162929::1738992894::1::::<><>::
+::res://Graphics/Runner/::1738583019
+RunnerFoot.png::CompressedTexture2D::7712595179569002238::1718015867::1738992894::1::::<><>::
+RunnerHead.png::CompressedTexture2D::850684366859265834::1718015867::1738992894::1::::<><>::
+RunnerLeg.png::CompressedTexture2D::5878325174428855373::1718015867::1738992894::1::::<><>::
+RunnerThigh.png::CompressedTexture2D::2073157953527119560::1718015867::1738992894::1::::<><>::
+::res://Graphics/Wizard/::1738583019
+WizardArm.png::CompressedTexture2D::1509159703875232934::1694944065::1738992894::1::::<><>::
+WizardHead.png::CompressedTexture2D::8293759841821965070::1694777399::1738992894::1::::<><>::
+WizardInnerClaw.png::CompressedTexture2D::5378692496451909382::1694777399::1738992894::1::::<><>::
+WizardLeftJaw.png::CompressedTexture2D::7585311784372468859::1694777399::1738992894::1::::<><>::
+WizardLowerLeg.png::CompressedTexture2D::1862360207408535092::1694777399::1738992894::1::::<><>::
+WizardOuterClaw.png::CompressedTexture2D::2514701201444351731::1694777399::1738992894::1::::<><>::
+WizardRightJaw.png::CompressedTexture2D::1823172879883343679::1694777399::1738992894::1::::<><>::
+WizardTorso.png::CompressedTexture2D::6899105069215391640::1694777399::1738992894::1::::<><>::
+WizardUpperLeg.png::CompressedTexture2D::841383379244371201::1694777399::1738992894::1::::<><>::
+::res://Monstra-Fragilis/::1738992916
+Bash (2).png::CompressedTexture2D::4803206724108062881::1650088407::1738992914::1::::<><>::
+Bash.png::CompressedTexture2D::5609995218619647766::1650088407::1738992914::1::::<><>::
+Blast (2).png::CompressedTexture2D::3937095003451027865::1650088407::1738992914::1::::<><>::
+Blast.png::CompressedTexture2D::4982028067799635328::1650088407::1738992914::1::::<><>::
+CreditsBackground2 (2).png::CompressedTexture2D::77065445646393846::1650164608::1738992914::1::::<><>::
+CreditsBackground2.png::CompressedTexture2D::1028910055997773433::1650164608::1738992914::1::::<><>::
+CreditsBackground (2).png::CompressedTexture2D::5541086722176885067::1650164248::1738992914::1::::<><>::
+CreditsBackground.png::CompressedTexture2D::1137380583291857483::1650164248::1738992914::1::::<><>::
+Decimate (2).png::CompressedTexture2D::5820244081570393918::1650088407::1738992914::1::::<><>::
+Decimate.png::CompressedTexture2D::4560832304787826824::1650088407::1738992914::1::::<><>::
+FelixHelixihare (2).png::CompressedTexture2D::1342321869385996294::1650088407::1738992913::1::::<><>::
+FelixHelixihare.png::CompressedTexture2D::8538063990710953772::1650088407::1738992913::1::::<><>::
+Fireball (2).png::CompressedTexture2D::8300723004764032094::1650168185::1738992913::1::::<><>::
+Fireball.png::CompressedTexture2D::2060098300517074538::1650168185::1738992913::1::::<><>::
+Grunt0-0 (2).png::CompressedTexture2D::809560990815821713::1649994403::1738992913::1::::<><>::
+Grunt0-0.png::CompressedTexture2D::2019480296488047840::1649994403::1738992916::1::::<><>::
+Grunt0-1 (2).png::CompressedTexture2D::2007972910530737290::1649994403::1738992916::1::::<><>::
+Grunt0-1.png::CompressedTexture2D::8969967617017476620::1649994403::1738992916::1::::<><>::
+Grunt1-0 (2).png::CompressedTexture2D::8830873630333553792::1650168181::1738992916::1::::<><>::
+Grunt1-0.png::CompressedTexture2D::7664253781100594928::1650168181::1738992916::1::::<><>::
+Grunt1-1 (2).png::CompressedTexture2D::4685264004088540456::1650168181::1738992916::1::::<><>::
+Grunt1-1.png::CompressedTexture2D::2700941013943699451::1650168181::1738992916::1::::<><>::
+Grunt2-0 (2).png::CompressedTexture2D::3644797103749780718::1650168181::1738992916::1::::<><>::
+Grunt2-0.png::CompressedTexture2D::7101761387364901368::1650168181::1738992916::1::::<><>::
+Grunt2-1 (2).png::CompressedTexture2D::1784412612764527976::1650168197::1738992916::1::::<><>::
+Grunt2-1.png::CompressedTexture2D::2175504657125086903::1650168197::1738992916::1::::<><>::
+LevelMenu (2).png::CompressedTexture2D::7429676434417101275::1650088415::1738992916::1::::<><>::
+LevelMenu.png::CompressedTexture2D::3889739644507026179::1650088415::1738992916::1::::<><>::
+Luis-0 (2).png::CompressedTexture2D::2082611110884716705::1650169031::1738992915::1::::<><>::
+Luis-0.png::CompressedTexture2D::8155164133465455213::1650169031::1738992915::1::::<><>::
+Luis-1 (2).png::CompressedTexture2D::7922937121968444832::1650169031::1738992915::1::::<><>::
+Luis-1.png::CompressedTexture2D::8721714614788128725::1650169031::1738992915::1::::<><>::
+MainBackground2 (2).png::CompressedTexture2D::5507289981929830112::1650081972::1738992915::1::::<><>::
+MainBackground2.png::CompressedTexture2D::2981248302787411181::1650081972::1738992915::1::::<><>::
+MainBackground (2).png::CompressedTexture2D::5845844000558998807::1650001495::1738992915::1::::<><>::
+MainBackground.png::CompressedTexture2D::1550379179279131446::1650001495::1738992915::1::::<><>::
+MrHytro (2).png::CompressedTexture2D::962480945406332521::1650164836::1738992915::1::::<><>::
+MrHytro.png::CompressedTexture2D::315637272492483812::1650164836::1738992915::1::::<><>::
+NoUIHealth (2).png::CompressedTexture2D::5176451549196245353::1650088425::1738992914::1::::<><>::
+NoUIHealth.png::CompressedTexture2D::8592743115172411140::1650088425::1738992914::1::::<><>::
+Play (2).png::CompressedTexture2D::2803038761827172412::1650088425::1738992914::1::::<><>::
+Play.png::CompressedTexture2D::5657453361222256044::1650088425::1738992914::1::::<><>::
+Player0 (2).png::CompressedTexture2D::125734592417628991::1650168219::1738992914::1::::<><>::
+Player0.png::CompressedTexture2D::7539298589253465038::1650168219::1738992914::1::::<><>::
+Player1 (2).png::CompressedTexture2D::8419977719375915514::1650168219::1738992912::1::::<><>::
+Player1.png::CompressedTexture2D::6285312462503796762::1650168219::1738992912::1::::<><>::
+Player2 (2).png::CompressedTexture2D::1072974910880841546::1650168219::1738992912::1::::<><>::
+Player2.png::CompressedTexture2D::2384496720880900564::1650168219::1738992912::1::::<><>::
+Retry (2).png::CompressedTexture2D::8104604842881042696::1650088425::1738992912::1::::<><>::
+Retry.png::CompressedTexture2D::1524551223293870507::1650088425::1738992912::1::::<><>::
+Runner0-0 (2).png::CompressedTexture2D::5670789303658728778::1649995141::1738992912::1::::<><>::
+Runner0-0.png::CompressedTexture2D::5327019876326293197::1649995141::1738992912::1::::<><>::
+Runner0-1 (2).png::CompressedTexture2D::8784785609904196845::1649995137::1738992912::1::::<><>::
+Runner0-1.png::CompressedTexture2D::4707871609907539452::1649995137::1738992912::1::::<><>::
+Runner1-0 (2).png::CompressedTexture2D::8896680774662980795::1650175685::1738992912::1::::<><>::
+Runner1-0.png::CompressedTexture2D::1917719987803824517::1650175685::1738992912::1::::<><>::
+Runner1-1 (2).png::CompressedTexture2D::9077346027783159977::1650175676::1738992911::1::::<><>::
+Runner1-1.png::CompressedTexture2D::4029235637872526460::1650175676::1738992911::1::::<><>::
+Runner2-0 (2).png::CompressedTexture2D::4470487399864876621::1650175680::1738992911::1::::<><>::
+Runner2-0.png::CompressedTexture2D::3303239567804717647::1650175680::1738992911::1::::<><>::
+Runner2-1 (2).png::CompressedTexture2D::1514777061051011331::1650175683::1738992911::1::::<><>::
+Runner2-1.png::CompressedTexture2D::3693764409499011350::1650175683::1738992911::1::::<><>::
+Score (2).png::CompressedTexture2D::7684551761656061391::1650088938::1738992911::1::::<><>::
+Score.png::CompressedTexture2D::507264606736016532::1650088938::1738992911::1::::<><>::
+Title (2).png::CompressedTexture2D::675732923625500630::1650072358::1738992911::1::::<><>::
+Title.png::CompressedTexture2D::8280142810676536768::1650072358::1738992911::1::::<><>::
+TitleBackground2 (2).png::CompressedTexture2D::377316238395454601::1650081967::1738992911::1::::<><>::
+TitleBackground2.png::CompressedTexture2D::5799431482956850720::1650081967::1738992911::1::::<><>::
+TitleBackground3 (2).png::CompressedTexture2D::7282779985456086972::1650164206::1738992911::1::::<><>::
+TitleBackground3.png::CompressedTexture2D::8670659900897804153::1650164206::1738992911::1::::<><>::
+TitleBackground4 (2).png::CompressedTexture2D::6717133063525389872::1650164616::1738992911::1::::<><>::
+TitleBackground4.png::CompressedTexture2D::6175655866679215499::1650164616::1738992911::1::::<><>::
+TitleBackground (2).png::CompressedTexture2D::8898581573946974759::1650072358::1738992911::1::::<><>::
+TitleBackground.png::CompressedTexture2D::8888028861428128929::1650072358::1738992913::1::::<><>::
+ToTitle (2).png::CompressedTexture2D::2768605880990956350::1650088432::1738992913::1::::<><>::
+ToTitle.png::CompressedTexture2D::288286284980939570::1650088432::1738992913::1::::<><>::
+Wizard0-0A (2).png::CompressedTexture2D::8547103876381483111::1649994403::1738992913::1::::<><>::
+Wizard0-0A.png::CompressedTexture2D::403685907820795802::1649994403::1738992913::1::::<><>::
+Wizard0-0B (2).png::CompressedTexture2D::2645178038145471577::1649994403::1738992913::1::::<><>::
+Wizard0-0B.png::CompressedTexture2D::911322832921629240::1649994403::1738992913::1::::<><>::
+Wizard0-1A (2).png::CompressedTexture2D::3664049138767556248::1649994403::1738992913::1::::<><>::
+Wizard0-1A.png::CompressedTexture2D::4506781441889350626::1649994403::1738992913::1::::<><>::
+Wizard0-1B (2).png::CompressedTexture2D::4693333432247465660::1649994403::1738992913::1::::<><>::
+Wizard0-1B.png::CompressedTexture2D::1581619204912370327::1649994403::1738992913::1::::<><>::
+Wizard1-0A (2).png::CompressedTexture2D::2120895950284378873::1650168236::1738992913::1::::<><>::
+Wizard1-0A.png::CompressedTexture2D::578178027303986441::1650168236::1738992913::1::::<><>::
+Wizard1-0B (2).png::CompressedTexture2D::9161019205684611103::1650168236::1738992913::1::::<><>::
+Wizard1-0B.png::CompressedTexture2D::6478728824190069045::1650168236::1738992913::1::::<><>::
+Wizard1-1A (2).png::CompressedTexture2D::4626086614380906443::1650168236::1738992913::1::::<><>::
+Wizard1-1A.png::CompressedTexture2D::1515908764675586038::1650168236::1738992913::1::::<><>::
+Wizard1-1B (2).png::CompressedTexture2D::2614399813602586365::1650168236::1738992913::1::::<><>::
+Wizard1-1B.png::CompressedTexture2D::8685349273106495923::1650168236::1738992913::1::::<><>::
+Wizard2-0A (2).png::CompressedTexture2D::4068211851584114394::1650168236::1738992913::1::::<><>::
+Wizard2-0A.png::CompressedTexture2D::8185019182742624763::1650168236::1738992913::1::::<><>::
+Wizard2-0B (2).png::CompressedTexture2D::409867299846199297::1650168236::1738992913::1::::<><>::
+Wizard2-0B.png::CompressedTexture2D::1084609951776090905::1650168236::1738992913::1::::<><>::
+Wizard2-1A (2).png::CompressedTexture2D::8823332648428013058::1650168236::1738992913::1::::<><>::
+Wizard2-1A.png::CompressedTexture2D::1364390111680780322::1650168236::1738992913::1::::<><>::
+Wizard2-1B (2).png::CompressedTexture2D::1197190837927096026::1650168236::1738992913::1::::<><>::
+Wizard2-1B.png::CompressedTexture2D::2282212144745158097::1650168236::1738992913::1::::<><>::
+::res://OLD/::1692444597
+::res://OLD/Scenes/::1738992583
+Enemy.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://icon.png
+Fireball.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Fireball.png
+GameMaster.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://OLD/Scripts/GameMaster.gd<>res://OLD/Scripts/Enemies.gd<>res://icon.png<>res://OLD/Scripts/Bash.gd<>res://OLD/Scripts/Blast.gd<>res://OLD/Scripts/Decimate.gd<>res://OLD/Scripts/Upgrade.gd<>res://OLD/Scripts/MenuButton.gd<>res://Monstra-Fragilis/MainBackground2.png<>res://Monstra-Fragilis/Bash.png<>res://Monstra-Fragilis/Blast.png<>res://Monstra-Fragilis/Retry.png<>res://Monstra-Fragilis/Decimate.png<>res://Monstra-Fragilis/ToTitle.png
+Grunt0.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Grunt0-1.png<>res://Monstra-Fragilis/Grunt0-0.png
+Grunt1.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Grunt1-0.png<>res://Monstra-Fragilis/Grunt1-1.png
+Grunt2.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Grunt2-1.png<>res://Monstra-Fragilis/Grunt2-0.png
+Grunt.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://OLD/Scripts/Grunt.gd
+LuisTheBoss.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Luis-0.png<>res://OLD/Scripts/TheBoss1.gd<>res://Monstra-Fragilis/Luis-1.png
+Runner0.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Runner0-1.png<>res://Monstra-Fragilis/Runner0-0.png
+Runner1.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Runner1-0.png<>res://Monstra-Fragilis/Runner1-1.png
+Runner2.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Runner2-0.png<>res://Monstra-Fragilis/Runner2-1.png
+Shard.tscn::PackedScene::-1::1738992893::0::1::::<><>::
+ShardEmitter.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://OLD/Scripts/ShardEmitter.gd<>res://icon.png
+TitleScene.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://OLD/Scripts/TitleScene.gd<>res://Monstra-Fragilis/Player0.png<>res://OLD/Scripts/MenuButton.gd<>res://OLD/Scripts/MenuOrbit.gd<>res://Monstra-Fragilis/TitleBackground4.png<>res://Monstra-Fragilis/Title.png<>res://Monstra-Fragilis/Play.png<>res://Monstra-Fragilis/FelixHelixihare.png<>res://Monstra-Fragilis/LevelMenu.png<>res://Monstra-Fragilis/NoUIHealth.png<>res://Monstra-Fragilis/CreditsBackground2.png<>res://Monstra-Fragilis/MrHytro.png
+Wizard0.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://Monstra-Fragilis/Wizard0-1A.png<>res://Monstra-Fragilis/Wizard0-0B.png<>res://Monstra-Fragilis/Wizard0-0A.png<>res://Monstra-Fragilis/Wizard0-1B.png
+Wizard1.tscn::PackedScene::-1::1738992894::0::1::::<><>::res://Monstra-Fragilis/Wizard1-1A.png<>res://Monstra-Fragilis/Wizard1-0A.png<>res://Monstra-Fragilis/Wizard1-1B.png<>res://Monstra-Fragilis/Wizard1-0B.png
+Wizard2.tscn::PackedScene::-1::1738992894::0::1::::<><>::res://Monstra-Fragilis/Wizard2-1A.png<>res://Monstra-Fragilis/Wizard2-1B.png<>res://Monstra-Fragilis/Wizard2-0A.png<>res://Monstra-Fragilis/Wizard2-0B.png
+Wizard.tscn::PackedScene::-1::1738992893::0::1::::<><>::res://OLD/Scripts/Wizard.gd
+::res://OLD/Scripts/::1738992605
+Bash.gd::GDScript::-1::1738992893::0::1::::<>VBoxContainer<>::
+Blast.gd::GDScript::-1::1738992893::0::1::::<>VBoxContainer<>::
+Decimate.gd::GDScript::-1::1738992893::0::1::::<>VBoxContainer<>::
+Enemies.gd::GDScript::-1::1738992893::0::1::::<>Node2D<>::
+GameMaster.gd::GDScript::-1::1738992893::0::1::::<>Node2D<>::
+Grunt.gd::GDScript::-1::1738992893::0::1::::<>CharacterBody2D<>::
+MenuButton.gd::GDScript::-1::1738992893::0::1::::<>Node<>::
+MenuOrbit.gd::GDScript::-1::1738992893::0::1::::<>CharacterBody2D<>::
+ShardEmitter.gd::GDScript::-1::1738992893::0::1::::<>Sprite2D<>::
+TheBoss1.gd::GDScript::-1::1738992893::0::1::::<>Node2D<>::
+TitleScene.gd::GDScript::-1::1738992893::0::1::::<>Node2D<>::
+Upgrade.gd::GDScript::-1::1738992893::0::1::::<>VBoxContainer<>::
+Wizard.gd::GDScript::-1::1738992893::0::1::::<>Node2D<>::
+::res://Scenes/::1738993353
+Alpha.tscn::PackedScene::9004867177279653354::1738992892::0::1::::<><>::res://Scripts/Alpha.gd
+AnimationLab.tscn::PackedScene::4268191795827743100::1738992893::0::1::::<><>::uid://dcnnlgh3obe6g
+Bonus.tscn::PackedScene::3782164919767556379::1738992893::0::1::::<><>::res://Scripts/Bonus.gd
+Grunt.tscn::PackedScene::3968126623086737763::1738992893::0::1::::<><>::res://Scripts/Grunt.gd<>uid://csnnj5p8gejlp
+GruntLightbearerLeftHandedModel.tscn::PackedScene::4636074105197792259::1738992893::0::1::::<><>::uid://bxp76myh0b65h
+GruntLightbearerRightHandedModel.tscn::PackedScene::2063812392879452031::1738992893::0::1::::<><>::uid://bxp76myh0b65h
+GruntModel.tscn::PackedScene::5481000441524721293::1738992893::0::1::::<><>::uid://bxp76myh0b65h
+LightProp.tscn::PackedScene::1794160452414552773::1738992893::0::1::::<><>::res://Scripts/LightProp.gd
+LuisTheBoss.tscn::PackedScene::8928474827397010507::1738992893::0::1::::<><>::res://Scripts/LuisTheBoss.gd
+NewGame.tscn::PackedScene::4390781274645330649::1738993352::0::1::::<><>::res://Scripts/NewGame.gd<>res://Scripts/Level.gd<>uid://of1cuxuhagmv::::res://icon.png<>res://Scripts/PauseMenu.gd<>uid://ckxmvdc1axd3f::::res://Graphics/pause.png<>uid://byypkck6tvyvf::::res://Graphics/GameOverMenu.png<>uid://12htbkdv2e1u::::res://Graphics/Powers/AethericType-Chassis.png<>res://Scripts/PowerSelect.gd<>uid://d2plu54mg2wec::::res://Graphics/LevelCompleteMenu.png<>uid://8fcd282idvbu::::res://Graphics/Powers/AethericType-Input.png<>uid://d03ya8xrx1g1j::::res://Graphics/PausedMenu.png<>res://Scripts/PowerManager.gd<>uid://jqqo4b341wh::::res://Scenes/Power.tscn<>uid://brytbuhfh66ye::::res://Scripts/Iris.tres<>uid://bhd2wo5w2n5va::::res://Graphics/Powers/Power-Bash.png<>uid://bd58gug4w0hpm::::res://Graphics/Powers/Power-Sweep.png<>uid://dmjjoh4f14y8i::::res://Graphics/Powers/Power-Blast.png<>uid://csdjb7t7gv1hc::::res://Graphics/Powers/Power-Burst.png<>uid://cue1aieteq7lb::::res://Graphics/Powers/Power-Sludge.png<>uid://dyqgn0juni6xx::::res://Graphics/Powers/Power-Flash.png
+Power.tscn::PackedScene::19580224583533283::1738992893::0::1::::<><>::res://Scripts/Power.gd<>uid://bs0lwx4lxls8m
+Runner.tscn::PackedScene::8845702047152820870::1738992893::0::1::::<><>::res://Scripts/Grunt.gd<>uid://csnnj5p8gejlp
+RunnerModel.tscn::PackedScene::7322869009722512301::1738992893::0::1::::<><>::uid://mecwag7jkpao
+Slime.tscn::PackedScene::361621795121026435::1738992893::0::1::::<><>::res://Scripts/Slime.gd
+TestPropSet.tscn::PackedScene::6577299109117133461::1738993351::0::1::::<><>::uid://0tdtb7yt5dmb::::res://Scenes/LightProp.tscn
+Wizard.tscn::PackedScene::1629065901490267156::1738993351::0::1::::<><>::res://Scripts/Wizard.gd
+WizardModel.tscn::PackedScene::8827997941604937::1738993351::0::1::::<><>::uid://vrbv0v7ku76i::::res://Graphics/Wizard/WizardArm.png<>uid://civqjrguqxk6i::::res://Graphics/Wizard/WizardInnerClaw.png<>uid://bb3e05fqv8cvj::::res://Graphics/Wizard/WizardOuterClaw.png<>uid://c5j8it58bqyls::::res://Graphics/Wizard/WizardTorso.png<>uid://l8tpxkb5hg6t::::res://Graphics/Wizard/WizardUpperLeg.png<>uid://1se2hnyc2xa7::::res://Graphics/Wizard/WizardLowerLeg.png<>uid://dqftao4rb8ogs::::res://Graphics/Wizard/WizardHead.png<>uid://dgcm8hisd17yl::::res://Graphics/Wizard/WizardLeftJaw.png<>uid://08fnj7nwalid::::res://Graphics/Wizard/WizardRightJaw.png
+::res://Scripts/::1753448221
+Alpha.gd::GDScript::-1::1738992892::0::1::::<>CharacterBody2D<>::
+Bonus.gd::GDScript::-1::1738992892::0::1::::<>CharacterBody2D<>::
+Cooldown1.tres::VisualShader::7095424716766683538::1738993187::0::1::::<><>::
+Cooldown2.tres::VisualShader::4934807829266980713::1738993187::0::1::::<><>::
+Cooldown3.tres::VisualShader::7962414254041879009::1738993187::0::1::::<><>::
+CrabAnimation.gd::GDScript::-1::1738992892::0::1::::<>Node2D<>::
+Grunt.gd::GDScript::-1::1738992892::0::1::::<>CharacterBody2D<>::
+Iris.tres::VisualShader::3630332561811974264::1738993187::0::1::::<><>::
+Level.gd::GDScript::-1::1738992892::0::1::::<>Node2D<>::
+LevelManager.gd::GDScript::-1::1738992892::0::1::::<>Node<>::
+LightProp.gd::GDScript::-1::1738992892::0::1::::<>Node2D<>::
+LuisTheBoss.gd::GDScript::-1::1738992892::0::1::::<>Node2D<>::
+NewGame.gd::GDScript::-1::1738992892::0::1::::<>Node2D<>::
+NewGame.gdshader::Shader::-1::1753448221::0::1::::<><>::
+PauseMenu.gd::GDScript::-1::1738992892::0::1::::<>Control<>::
+Power.gd::GDScript::-1::1738992892::0::1::::<>Control<>::
+PowerManager.gd::GDScript::-1::1738992892::0::1::::<>Control<>::
+PowerSelect.gd::GDScript::-1::1738992892::0::1::::<>TextureRect<>::
+Slime.gd::GDScript::-1::1738992892::0::1::::<>CharacterBody2D<>::
+Wizard.gd::GDScript::-1::1738993187::0::1::::<>CharacterBody2D<>::
+WordManager.gd::GDScript::-1::1738992892::0::1::::<>Node<>::

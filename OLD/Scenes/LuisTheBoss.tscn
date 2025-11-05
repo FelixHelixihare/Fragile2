@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://Monstra-Fragilis/Luis-0.png" type="Texture2D" id=1]
+[ext_resource path="res://OLD/Scripts/TheBoss1.gd" type="Script" id=2]
+[ext_resource path="res://Monstra-Fragilis/Luis-1.png" type="Texture2D" id=3]
+
+[sub_resource type="SpriteFrames" id=1]
+animations = [ {
+"frames": [ ExtResource( 1 ), ExtResource( 3 ) ],
+"loop": true,
+"name": "default",
+"speed": 5.0
+} ]
+
+[node name="LuisTheBoss" type="Node2D" groups=[
+"validTargets",
+]]
+script = ExtResource( 2 )
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2( 200, 0 )
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node2D"]
+position = Vector2( -7, 149 )
+frames = SubResource( 1 )
+playing = true
+
+[node name="Label" type="Label" parent="Node2D"]
+offset_left = -64.0
+offset_top = 60.0
+offset_right = 64.0
+offset_bottom = 74.0
+text = "Lorem Ipsum Dolor"
+align = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 15.0
+autostart = true
+
+[node name="Tween" type="Tween" parent="."]
+[connection signal="timeout" from="Timer" to="." method="_on_Timer_timeout"]

@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://OLD/Scripts/ShardEmitter.gd" type="Script" id=1]
+[ext_resource path="res://icon.png" type="Texture2D" id=2]
+
+[node name="ShardEmitter" type="Sprite2D"]
+texture = ExtResource( 2 )
+script = ExtResource( 1 )
+lifetime = 1.0
+
+[node name="Tween" type="Tween" parent="."]
+[connection signal="tween_completed" from="Tween" to="." method="_on_Tween_completed"]

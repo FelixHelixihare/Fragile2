@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3 uid="uid://fff4gaay8sqt"]
+
+[ext_resource type="Script" path="res://Scripts/Slime.gd" id="1_s47rx"]
+
+[node name="Slime" type="CharacterBody2D" groups=["Enemies"]]
+y_sort_enabled = true
+script = ExtResource("1_s47rx")
+betaNumber = 3
+textColor = Color(1, 0, 0, 1)
+
+[node name="WordHolder" type="Label" parent="."]
+z_index = 10
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -49.5
+offset_top = -62.0
+offset_right = 57.5
+offset_bottom = -36.0
+grow_horizontal = 2
+text = "ORION'S BELT"
+horizontal_alignment = 1
+
+[node name="BashRecover" type="Timer" parent="."]
+wait_time = 3.0
+
+[connection signal="timeout" from="BashRecover" to="." method="_on_BashRecover_timeout"]

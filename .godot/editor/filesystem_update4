@@ -1,0 +1,11 @@
+res://default_env.tres
+res://Scenes/TestPropSet.tscn
+res://Scripts/Wizard.gd
+res://Scripts/Iris.tres
+res://Scripts/NewGame.gdshader
+res://Scripts/Cooldown1.tres
+res://Scripts/Cooldown2.tres
+res://Scripts/Cooldown3.tres
+res://Scenes/Wizard.tscn
+res://Scenes/WizardModel.tscn
+res://Scenes/NewGame.tscn
